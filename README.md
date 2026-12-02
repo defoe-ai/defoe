@@ -10,13 +10,13 @@
 
 <br />
 
-[Defoe](https://defoe.ai) builds verbatim personal AI memory over Model Context Protocol (MCP) and governed institutional memory for regulated teams.
+[Defoe](https://defoe.ai) builds private personal AI memory over a remote Model Context Protocol (MCP) connector and customer-hosted institutional memory designed for UK regulated teams backed by machine-checked Lean 4 noninterference models (`0 sorry`, core Lean only).
 
-> **Status:** Preparing for early access across personal MCP clients and UK legal-team pilots.
+> **Status:** Invitation-only personal pilot (remote MCP + private Android testing) and pre-GA synthetic-data evaluation pilots for UK SRA-regulated legal teams.
 
 ## Links
 
 - **Website:** [defoe.ai](https://defoe.ai)
 - **Security & Governance:** [defoe.ai/security](https://defoe.ai/security/) · [`security.txt`](https://defoe.ai/.well-known/security.txt)
 - **Privacy Notice:** [defoe.ai/privacy](https://defoe.ai/privacy/)
-- **Contact & Pilot Enquiries:** [hello@defoe.ai](mailto:hello@defoe.ai)
+- **Contact & Pilot Enquiries:** [hello@defoe.ai](mailto:hello@defoe.ai) · **Security:** [security@defoe.ai](mailto:security@defoe.ai)
