@@ -1,20 +1,14 @@
 <div align="center">
   <a href="https://defoe.ai">
-    <img src="https://raw.githubusercontent.com/defoe-ai/.github/main/profile/assets/github-social-preview-1280x640.png" alt="Defoe — Verbatim AI memory, proved not promised" width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/defoe-ai/.github/main/profile/assets/banner-dark-1280x640.png" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/defoe-ai/.github/main/profile/assets/banner-light-1280x640.png" />
+      <img src="https://raw.githubusercontent.com/defoe-ai/.github/main/profile/assets/banner-light-1280x640.png" alt="Defoe — A little less starting over." width="100%" />
+    </picture>
   </a>
 </div>
 
 <br />
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/defoe-ai/.github/main/profile/assets/defoe-colophon-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/defoe-ai/.github/main/profile/assets/defoe-colophon-light.svg" />
-    <img src="https://raw.githubusercontent.com/defoe-ai/.github/main/profile/assets/defoe-colophon-light.svg" alt="The Defoe Colophon" width="44" height="44" />
-  </picture>
-  <h1>Defoe</h1>
-  <p><strong>Memory that stays intact, dated, and yours.</strong></p>
-</div>
 
 [Defoe](https://defoe.ai) builds verbatim personal AI memory over Model Context Protocol (MCP) and governed institutional memory for regulated teams.
 
