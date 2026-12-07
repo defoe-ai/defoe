@@ -10,13 +10,14 @@
 
 <br />
 
-[Defoe](https://defoe.ai) builds private personal AI memory over a remote Model Context Protocol (MCP) connector and customer-hosted institutional memory designed for UK regulated teams backed by machine-checked Lean 4 noninterference models (`0 sorry`, core Lean only).
+[Defoe](https://defoe.ai) builds private, verbatim personal AI memory carried across Claude, ChatGPT, and coding tools (Claude Code, Cursor / Grok Build, Codex) over a remote Model Context Protocol (MCP) connector — alongside customer-hosted separated team workspaces for high-trust organisations, consultancies, research groups, and regulated firms (including UK law firms), backed by machine-checked Lean 4 noninterference models (`0 sorry`, core Lean only).
 
-> **Status:** Invitation-only personal pilot (remote MCP + private Android testing) and pre-GA synthetic-data evaluation pilots for UK SRA-regulated legal teams.
+> **Status:** Operated pre-incorporation in London by sole founder Ananda Krishnan (trading as Defoe; UK company incorporation pending). Wave 1 opens **400 founding Personal MCP tester places** (6 months free after a [60-second survey](https://defoe.ai/start/?track=personal)); [Defoe for Teams](https://defoe.ai/enterprise/) is in pre-GA sample-data evaluation.
 
 ## Links
 
-- **Website:** [defoe.ai](https://defoe.ai)
+- **Website:** [defoe.ai](https://defoe.ai) · **All guides & comparisons:** [defoe.ai/guides](https://defoe.ai/guides/)
+- **MCP memory server:** [defoe.ai/mcp-memory-server](https://defoe.ai/mcp-memory-server/) · **Research journal:** [defoe.ai/research](https://defoe.ai/research/)
 - **Security & Governance:** [defoe.ai/security](https://defoe.ai/security/) · [`security.txt`](https://defoe.ai/.well-known/security.txt)
 - **Privacy Notice:** [defoe.ai/privacy](https://defoe.ai/privacy/)
 - **Contact & Pilot Enquiries:** [hello@defoe.ai](mailto:hello@defoe.ai) · **Security:** [security@defoe.ai](mailto:security@defoe.ai)
